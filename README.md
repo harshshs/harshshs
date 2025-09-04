@@ -16,11 +16,7 @@ I’m passionate about core computer science (Operating Systems, Computer Networ
 ## 🚀 Experience
 - **SDE Intern — Pixellus Design Pvt Ltd (2025)**  
   - Built 10+ responsive, scalable UI components and implemented backend APIs.  
-  - Optimized RESTful APIs to reduce median latency by **~30%** and added real-time monitoring hooks.
-
-- **ML Trainee Intern — Amazon (2024)**  
-  - Worked on toxic comment detection using transformer-based models and classical ML techniques.  
-  - Improved model performance and production-readiness for moderated content workflows.
+  - Optimized RESTful APIs to reduce median latency by **~30%** and added real-time monitoring hooks
 
 ---
 
