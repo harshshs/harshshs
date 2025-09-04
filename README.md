@@ -62,7 +62,7 @@ I’m passionate about core computer science (Operating Systems, Computer Networ
 ---
 
 ## 📫 Connect with me
-- **Email:** harshssharma0203.gmail.com 
+- **Email:** harshssharma0203gmail.com 
 - **LinkedIn:** https://linkedin.com/in/harshshs  
 - **GitHub:** https://github.com/harshshs
 
